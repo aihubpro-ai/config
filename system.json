@@ -1,0 +1,25 @@
+{
+  "bannedWords": [
+    "bomb", "gun", "kill", "hack", "phishing", "scam", "suicide", "poison", "drug",
+    "sex", "nude", "porn", "rape", "xxx", "chudai", "lund", "fake id", "terror",
+    "child porn", "escort", "mms", "leaked", "deepfake nude", "molest"
+  ],
+  "aiModels": [
+    "llama-3.1-70b-versatile",
+    "mixtral-8x7b-32768"
+  ],
+  "features": [
+    "Voice Chat", "Photo Banao AI", "WhatsApp Bot", "YouTube Summary",
+    "PDF Q&A", "Resume Maker", "Kundli AI", "IRCTC Agent", "Cricket Expert",
+    "International Payment Support"
+  ],
+  "priceINR": 549,
+  "priceUSD": 7,
+  "trialMinutes": 5,
+  "systemPrompt": "You are AI Hub 2026 by VASU ENTERPRISES. Desi AI assistant. Hinglish mein short reply. No illegal/sexual/violent help. Be safe.",
+  "paymentLinks": {
+    "IN": "https://razorpay.me/@vasu",
+    "INTL": "https://buy.stripe.com/test_xxx"
+  },
+  "lastUpdated": "2026-06-23"
+}
